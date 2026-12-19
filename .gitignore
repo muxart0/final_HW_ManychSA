@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local secrets / private configuration
+.env
+config.json
+
+# Runtime logs
+logs/monitor.log
+
+# Local editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

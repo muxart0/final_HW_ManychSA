@@ -1,0 +1,49 @@
+{
+  "description": "Synthetic educational fixture data only. These values are NOT real VirusTotal results and are used only for reproducible offline demonstrations with RFC 5737 TEST-NET IP addresses.",
+  "reports": {
+    "203.0.113.45": {
+      "status": "fixture",
+      "source": "synthetic_virustotal_fixture",
+      "malicious": 8,
+      "suspicious": 1,
+      "harmless": 2,
+      "undetected": 1,
+      "total_engines": 12,
+      "reputation": -15,
+      "permalink": null
+    },
+    "198.51.100.23": {
+      "status": "fixture",
+      "source": "synthetic_virustotal_fixture",
+      "malicious": 5,
+      "suspicious": 2,
+      "harmless": 2,
+      "undetected": 1,
+      "total_engines": 10,
+      "reputation": -8,
+      "permalink": null
+    },
+    "192.0.2.77": {
+      "status": "fixture",
+      "source": "synthetic_virustotal_fixture",
+      "malicious": 0,
+      "suspicious": 1,
+      "harmless": 6,
+      "undetected": 3,
+      "total_engines": 10,
+      "reputation": 0,
+      "permalink": null
+    },
+    "203.0.113.88": {
+      "status": "fixture",
+      "source": "synthetic_virustotal_fixture",
+      "malicious": 1,
+      "suspicious": 3,
+      "harmless": 2,
+      "undetected": 3,
+      "total_engines": 9,
+      "reputation": -2,
+      "permalink": null
+    }
+  }
+}

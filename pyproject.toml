@@ -1,0 +1,15 @@
+[project]
+name = "educational-security-monitor"
+version = "1.1.0"
+description = "Educational automated monitoring and risk-based response using Suricata logs, VirusTotal and Vulners CVE data"
+requires-python = ">=3.8"
+dependencies = [
+  "requests>=2.31.0,<3.0.0",
+  "pandas>=2.0.0,<4.0.0",
+  "matplotlib>=3.7.0,<4.0.0"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
